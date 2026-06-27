@@ -1,0 +1,2 @@
+1|bolso|20|bolso de prueba|prod_1.webp
+2|llavero|15|llavero personalizado|
